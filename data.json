@@ -1,0 +1,12 @@
+[
+    {
+        "loai": "thu",
+        "so_tien": 50000000.0,
+        "mo_ta": "tien luong"
+    },
+    {
+        "loai": "chi",
+        "so_tien": 30000.0,
+        "mo_ta": "tien an sang"
+    }
+]
